@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\lenovo\\source\\repos\\debuggersdemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{898BBAB9-C22C-4F04-8C1A-B07D3D86DDA4}|..\\..\\..\\OneDrive\\Desktop\\DotNet\\04Demo_OOP_Inheritance\\04Demo_OOP_Inheritance.csproj|c:\\users\\lenovo\\onedrive\\desktop\\dotnet\\04demo_oop_inheritance\\logic\\inheritancepart1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{898BBAB9-C22C-4F04-8C1A-B07D3D86DDA4}|..\\..\\..\\OneDrive\\Desktop\\DotNet\\04Demo_OOP_Inheritance\\04Demo_OOP_Inheritance.csproj|c:\\users\\lenovo\\onedrive\\desktop\\dotnet\\04demo_oop_inheritance\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InheritancePart1.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\DotNet\\04Demo_OOP_Inheritance\\Logic\\InheritancePart1.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive\\Desktop\\DotNet\\04Demo_OOP_Inheritance\\Logic\\InheritancePart1.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\DotNet\\04Demo_OOP_Inheritance\\Logic\\InheritancePart1.cs",
+              "RelativeToolTip": "..\\..\\..\\OneDrive\\Desktop\\DotNet\\04Demo_OOP_Inheritance\\Logic\\InheritancePart1.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowCAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T09:33:12.8Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\lenovo\\OneDrive\\Desktop\\DotNet\\04Demo_OOP_Inheritance\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive\\Desktop\\DotNet\\04Demo_OOP_Inheritance\\Program.cs",
+              "ToolTip": "C:\\Users\\lenovo\\OneDrive\\Desktop\\DotNet\\04Demo_OOP_Inheritance\\Program.cs",
+              "RelativeToolTip": "..\\..\\..\\OneDrive\\Desktop\\DotNet\\04Demo_OOP_Inheritance\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-25T09:31:42.067Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+D:\DotNet\14Demo_Explicit_Interface\bin\Debug\net10.0\14Demo_Explicit_Interface.exe
+D:\DotNet\14Demo_Explicit_Interface\bin\Debug\net10.0\14Demo_Explicit_Interface.deps.json
+D:\DotNet\14Demo_Explicit_Interface\bin\Debug\net10.0\14Demo_Explicit_Interface.runtimeconfig.json
+D:\DotNet\14Demo_Explicit_Interface\bin\Debug\net10.0\14Demo_Explicit_Interface.runtimeconfig.dev.json
+D:\DotNet\14Demo_Explicit_Interface\bin\Debug\net10.0\14Demo_Explicit_Interface.dll
+D:\DotNet\14Demo_Explicit_Interface\bin\Debug\net10.0\14Demo_Explicit_Interface.pdb
+D:\DotNet\14Demo_Explicit_Interface\obj\Debug\net10.0\14Demo_Explicit_Interface.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNet\14Demo_Explicit_Interface\obj\Debug\net10.0\14Demo_Explicit_Interface.AssemblyInfoInputs.cache
+D:\DotNet\14Demo_Explicit_Interface\obj\Debug\net10.0\14Demo_Explicit_Interface.AssemblyInfo.cs
+D:\DotNet\14Demo_Explicit_Interface\obj\Debug\net10.0\14Demo_Explicit_Interface.csproj.CoreCompileInputs.cache
+D:\DotNet\14Demo_Explicit_Interface\obj\Debug\net10.0\14Demo_Explicit_Interface.dll
+D:\DotNet\14Demo_Explicit_Interface\obj\Debug\net10.0\refint\14Demo_Explicit_Interface.dll
+D:\DotNet\14Demo_Explicit_Interface\obj\Debug\net10.0\14Demo_Explicit_Interface.pdb
+D:\DotNet\14Demo_Explicit_Interface\obj\Debug\net10.0\14Demo_Explicit_Interface.genruntimeconfig.cache
+D:\DotNet\14Demo_Explicit_Interface\obj\Debug\net10.0\ref\14Demo_Explicit_Interface.dll
+D:\DotNet\14Demo_Explicit_Interface\obj\Debug\net10.0\14Demo_E.B9BCA09E.Up2Date

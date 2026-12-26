@@ -1,0 +1,7 @@
+C:\Users\lenovo\source\repos\02Demo\bin\Debug\02Demo.exe.config
+C:\Users\lenovo\source\repos\02Demo\bin\Debug\02Demo.exe
+C:\Users\lenovo\source\repos\02Demo\bin\Debug\02Demo.pdb
+C:\Users\lenovo\source\repos\02Demo\obj\Debug\02Demo.csproj.AssemblyReference.cache
+C:\Users\lenovo\source\repos\02Demo\obj\Debug\02Demo.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\source\repos\02Demo\obj\Debug\02Demo.exe
+C:\Users\lenovo\source\repos\02Demo\obj\Debug\02Demo.pdb

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "14Demo_Explicit_Interface/1.0.0": {
+        "runtime": {
+          "14Demo_Explicit_Interface.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "14Demo_Explicit_Interface/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

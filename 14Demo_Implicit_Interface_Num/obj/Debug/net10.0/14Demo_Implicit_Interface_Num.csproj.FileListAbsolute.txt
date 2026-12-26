@@ -1,0 +1,16 @@
+D:\DotNet\14Demo_Implicit_Interface_Num\obj\Debug\net10.0\14Demo_Implicit_Interface_Num.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNet\14Demo_Implicit_Interface_Num\obj\Debug\net10.0\14Demo_Implicit_Interface_Num.AssemblyInfoInputs.cache
+D:\DotNet\14Demo_Implicit_Interface_Num\obj\Debug\net10.0\14Demo_Implicit_Interface_Num.AssemblyInfo.cs
+D:\DotNet\14Demo_Implicit_Interface_Num\obj\Debug\net10.0\14Demo_Implicit_Interface_Num.csproj.CoreCompileInputs.cache
+D:\DotNet\14Demo_Implicit_Interface_Num\bin\Debug\net10.0\14Demo_Implicit_Interface_Num.exe
+D:\DotNet\14Demo_Implicit_Interface_Num\bin\Debug\net10.0\14Demo_Implicit_Interface_Num.deps.json
+D:\DotNet\14Demo_Implicit_Interface_Num\bin\Debug\net10.0\14Demo_Implicit_Interface_Num.runtimeconfig.json
+D:\DotNet\14Demo_Implicit_Interface_Num\bin\Debug\net10.0\14Demo_Implicit_Interface_Num.runtimeconfig.dev.json
+D:\DotNet\14Demo_Implicit_Interface_Num\bin\Debug\net10.0\14Demo_Implicit_Interface_Num.dll
+D:\DotNet\14Demo_Implicit_Interface_Num\bin\Debug\net10.0\14Demo_Implicit_Interface_Num.pdb
+D:\DotNet\14Demo_Implicit_Interface_Num\obj\Debug\net10.0\14Demo_Implicit_Interface_Num.dll
+D:\DotNet\14Demo_Implicit_Interface_Num\obj\Debug\net10.0\refint\14Demo_Implicit_Interface_Num.dll
+D:\DotNet\14Demo_Implicit_Interface_Num\obj\Debug\net10.0\14Demo_Implicit_Interface_Num.pdb
+D:\DotNet\14Demo_Implicit_Interface_Num\obj\Debug\net10.0\14Demo_Implicit_Interface_Num.genruntimeconfig.cache
+D:\DotNet\14Demo_Implicit_Interface_Num\obj\Debug\net10.0\ref\14Demo_Implicit_Interface_Num.dll
+D:\DotNet\14Demo_Implicit_Interface_Num\obj\Debug\net10.0\14Demo_I.442FF119.Up2Date

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../../../OneDrive/Desktop/DotNet/04Demo_OOP_Inheritance/04Demo_OOP_Inheritance.csproj" Id="898bbab9-c22c-4f04-8c1a-b07d3d86dda4" />
+  <Project Path="../02DemoEmp/02DemoEmp.csproj" Id="64a8b40f-168e-42c7-aec4-440128512b11" />
+  <Project Path="../03DemoMyClassObject/03DemoMyClassObject.csproj" Id="8b0c68fb-b4ae-4e7e-b735-5086d49bc074" />
+  <Project Path="debuggersdemo.csproj" />
+</Solution>

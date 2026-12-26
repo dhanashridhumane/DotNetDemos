@@ -1,0 +1,16 @@
+C:\Users\lenovo\source\repos\debuggersdemo\bin\Debug\net10.0\debuggersdemo.exe
+C:\Users\lenovo\source\repos\debuggersdemo\bin\Debug\net10.0\debuggersdemo.deps.json
+C:\Users\lenovo\source\repos\debuggersdemo\bin\Debug\net10.0\debuggersdemo.runtimeconfig.json
+C:\Users\lenovo\source\repos\debuggersdemo\bin\Debug\net10.0\debuggersdemo.runtimeconfig.dev.json
+C:\Users\lenovo\source\repos\debuggersdemo\bin\Debug\net10.0\debuggersdemo.dll
+C:\Users\lenovo\source\repos\debuggersdemo\bin\Debug\net10.0\debuggersdemo.pdb
+C:\Users\lenovo\source\repos\debuggersdemo\obj\Debug\net10.0\debuggersdemo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lenovo\source\repos\debuggersdemo\obj\Debug\net10.0\debuggersdemo.AssemblyInfoInputs.cache
+C:\Users\lenovo\source\repos\debuggersdemo\obj\Debug\net10.0\debuggersdemo.AssemblyInfo.cs
+C:\Users\lenovo\source\repos\debuggersdemo\obj\Debug\net10.0\debuggersdemo.csproj.CoreCompileInputs.cache
+C:\Users\lenovo\source\repos\debuggersdemo\obj\Debug\net10.0\debuggersdemo.dll
+C:\Users\lenovo\source\repos\debuggersdemo\obj\Debug\net10.0\refint\debuggersdemo.dll
+C:\Users\lenovo\source\repos\debuggersdemo\obj\Debug\net10.0\debuggersdemo.pdb
+C:\Users\lenovo\source\repos\debuggersdemo\obj\Debug\net10.0\debuggersdemo.genruntimeconfig.cache
+C:\Users\lenovo\source\repos\debuggersdemo\obj\Debug\net10.0\ref\debuggersdemo.dll
+C:\Users\lenovo\source\repos\debuggersdemo\obj\Debug\net10.0\debugger.A768C56E.Up2Date
